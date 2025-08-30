@@ -22,7 +22,7 @@ Supports Students, Instructors, and Admins with role-based access.
 
 ### 1. Clone & Install
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/dograhimanshu/Course-Selling-Backend.git>
 cd course-selling-backend-pro
 npm install
 ```
